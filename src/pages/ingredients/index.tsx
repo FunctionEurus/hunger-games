@@ -191,13 +191,15 @@ export default function IngredientsPage() {
         </TextField>
       </Stack>
       {/* <IngeredientDisplay /> */}
-      {isLoading ? (
-        "loading..."
-      ) : data && data.length === 0 ? (
-        "No data"
-      ) : (
-        <ProductInterface product={data[0]} next={removeHead} />
-      )}
+      <Box sx={{ px: 6 }}>
+        {isLoading ? (
+          "loading..."
+        ) : data && data.length === 0 ? (
+          "No data"
+        ) : (
+          <ProductInterface product={data[0]} next={removeHead} />
+        )}
+      </Box>
 
       {/* <pre>{JSON.stringify(data, null, 2)}</pre> */}
     </React.Suspense>
